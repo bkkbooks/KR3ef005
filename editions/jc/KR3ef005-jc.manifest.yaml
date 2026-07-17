@@ -31,15 +31,15 @@ assets:
   markers:
   - {seq: 0, role: markers, filename: assets/KR3ef005_000-jc.markers.yaml, hash: 'sha256:8ec97e6b29ec8e65c83a4993be14109432ea69a4486cb51ce82166668878d104'}
   - {seq: 1, role: markers, filename: assets/KR3ef005_001-jc.markers.yaml, hash: 'sha256:ab1e39933edc65867f21a23bc69b932fd86544c62bbf24f2748def5b844d2c74'}
-  - {seq: 2, role: markers, filename: assets/KR3ef005_002-jc.markers.yaml, hash: 'sha256:cf84500f94e610b72779b699da0ada88ea5319c8062421c491cf0f464ba53d8d'}
-  - {seq: 3, role: markers, filename: assets/KR3ef005_003-jc.markers.yaml, hash: 'sha256:9ea2aba1e88bcda7a34cfbcc1100dc70b8895b3f373e524c1257fa1e1579ad00'}
-  - {seq: 4, role: markers, filename: assets/KR3ef005_004-jc.markers.yaml, hash: 'sha256:967459977723b1c3588d6b65a02493de0f95cbb3987260ed35e0d80a83fa3ff2'}
-  - {seq: 5, role: markers, filename: assets/KR3ef005_005-jc.markers.yaml, hash: 'sha256:8a55747b92326d262b887337c433c49d3cd12f505ad56deec47f79948c438711'}
-  - {seq: 6, role: markers, filename: assets/KR3ef005_006-jc.markers.yaml, hash: 'sha256:ce2b04720909c9cbf5c93c3487e3a41375f84aea246db0ef123efc562708e2cd'}
-  - {seq: 7, role: markers, filename: assets/KR3ef005_007-jc.markers.yaml, hash: 'sha256:6e2adfe90ef4f9482bde3de5e0d9bb69a0571ecbfe2cb21990f5712fab6bf924'}
+  - {seq: 2, role: markers, filename: assets/KR3ef005_002-jc.markers.yaml, hash: 'sha256:eea813120e877f2dd377b5e17228d81af8723d7201c093a7f88977549f484599'}
+  - {seq: 3, role: markers, filename: assets/KR3ef005_003-jc.markers.yaml, hash: 'sha256:501e21279b777670728471c809ba6c270cc4e6eb5e2fdcf0fd4280d45e418b00'}
+  - {seq: 4, role: markers, filename: assets/KR3ef005_004-jc.markers.yaml, hash: 'sha256:8bdb1bb1e665d671fd2a1c3fa03e460c80209b33194e4fee5f9bd7233db8c06e'}
+  - {seq: 5, role: markers, filename: assets/KR3ef005_005-jc.markers.yaml, hash: 'sha256:e2f036402bd6452c0b09861a7c4811fe57f3d6a1e898211a0c701660537cfbe6'}
+  - {seq: 6, role: markers, filename: assets/KR3ef005_006-jc.markers.yaml, hash: 'sha256:80c9b27107ba7d3dd33c3e32b044dbe968190bc30db1183e01281c0b1e66f1a3'}
+  - {seq: 7, role: markers, filename: assets/KR3ef005_007-jc.markers.yaml, hash: 'sha256:b5272f8f85fca8dfd6a8b80b2a45f459b8453a9d5b6865d526d6d053248c6d58'}
   - {seq: 8, role: markers, filename: assets/KR3ef005_008-jc.markers.yaml, hash: 'sha256:8d566d8c28acad2ffc60ba3997e8bf3013474c5dfe6526e614a9c68af508da53'}
   - {seq: 9, role: markers, filename: assets/KR3ef005_009-jc.markers.yaml, hash: 'sha256:3ca0ce78d8e23b818b3806b493fa57143d4fada7194863afa766fa659b4d5681'}
-  - {seq: 10, role: markers, filename: assets/KR3ef005_010-jc.markers.yaml, hash: 'sha256:d62477ef374b13551a162d2584d7bff42355314dfff7083f7415c301a88d41bc'}
+  - {seq: 10, role: markers, filename: assets/KR3ef005_010-jc.markers.yaml, hash: 'sha256:c73a9d14dd2b32df46b801661cf42a59d6b72a02d5ac5c1b75a9e178efea811d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -391,4 +391,4 @@ table_of_contents:
   label: 辨發汗吐下後病脈證並治法第二十二
   type: section
   level: 2
-hash: sha256:9b92515d635af6031bf64b540831d278a22e4a1306b56cd1e2c2cd76c8be3519
+hash: sha256:f6ec84001411b76d12010f46b2be122b4c4f34afbf2c4e99854d6882d042af59

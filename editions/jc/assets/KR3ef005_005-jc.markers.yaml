@@ -3118,9 +3118,11 @@ markers:
   - {type: 'tls:seg-end', offset: 6054, content: '', id: KR3ef005_jc_005-d9.d2.p216s3_end, seg_type: comm}
   - {type: 'tls:seg', offset: 6054, content: '', id: KR3ef005_jc_005-d9.d2.p216s4}
   - {type: punctuation, offset: 6056, content: (, id: KR3ef005_jc_005-bkkpn1448}
+  - {type: voice, offset: 6056, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 6058, content: ), id: KR3ef005_jc_005-bkkpn1449}
   - {type: 'tls:seg', offset: 6058, content: '', id: KR3ef005_jc_005-d9.d2.p216s5}
   - {type: punctuation, offset: 6060, content: (, id: KR3ef005_jc_005-bkkpn1450}
+  - {type: voice, offset: 6060, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 6062, content: ), id: KR3ef005_jc_005-bkkpn1451}
   - {type: 'tls:seg', offset: 6062, content: '', id: KR3ef005_jc_005-d9.d2.p216s6}
   - {type: 'tls:seg-start', offset: 6064, content: '', id: KR3ef005_jc_005-d9.d2.p216s7, seg_type: comm, member_ids: [KR3ef005_jc_005-d9.d2.p216s7, KR3ef005_jc_005-d9.d2.p216s8]}
@@ -5829,6 +5831,7 @@ markers:
   - {type: 'tls:seg-end', offset: 10955, content: '', id: KR3ef005_jc_005-d9.d2.p410s13_end, seg_type: comm}
   - {type: 'tls:seg', offset: 10955, content: '', id: KR3ef005_jc_005-d9.d2.p410s14}
   - {type: punctuation, offset: 10957, content: (, id: KR3ef005_jc_005-bkkpn2705}
+  - {type: voice, offset: 10957, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 10959, content: ), id: KR3ef005_jc_005-bkkpn2706}
   - {type: xml-element, offset: 10959, content: '', id: KR3ef005_jc_005-d9.d2p410_end, name: p, role: close, attrs: {'xml:id': KR3ef005_jc_005-d9.d2p410}}
   - {type: xml-element, offset: 10959, content: '', id: KR3ef005_jc_005-d9.d2p412, name: p, role: open, attrs: {'xml:id': KR3ef005_jc_005-d9.d2p412}}
@@ -6488,4 +6491,4 @@ markers:
   - {type: punctuation, offset: 12063, content: 。, id: KR3ef005_jc_005-bkkpn3004}
   - {type: xml-element, offset: 12063, content: '', id: KR3ef005_jc_005-d9.d3p40_end, name: p, role: close, attrs: {'xml:id': KR3ef005_jc_005-d9.d3p40}}
   back: []
-hash: sha256:8a55747b92326d262b887337c433c49d3cd12f505ad56deec47f79948c438711
+hash: sha256:e2f036402bd6452c0b09861a7c4811fe57f3d6a1e898211a0c701660537cfbe6

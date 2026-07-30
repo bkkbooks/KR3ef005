@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ef005_000.yaml, hash: 'sha256:b2df2af421a485dbe824327ebc5af554ffc0132b28bc546ffe401e8082aa977a'}
+  - {seq: 0, filename: KR3ef005_000.yaml, hash: 'sha256:c059353a7d35c22dccb6287dec8ddbab3e4db7b5fd5e9fb0bf5d9bab5f9f30ef'}
   - {seq: 1, filename: KR3ef005_001.yaml, hash: 'sha256:4a5191512ee1382c796ecddfa8346bd8b0b0ae0d842a8aaaa7ab538a5a086dea'}
   - {seq: 2, filename: KR3ef005_002.yaml, hash: 'sha256:7e9dd4c3539b385cdf34e98dfdbc35d2f5aee58f1c89a627a5cf432da6803a52'}
   - {seq: 3, filename: KR3ef005_003.yaml, hash: 'sha256:bcf35575a294fff2c3c25c79a7de61894d1ed2613c925ca165f5cbd6cd2ea3aa'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 9, filename: KR3ef005_009.yaml, hash: 'sha256:1c3b7875bb1bf3d8d2a38fbf25c14bc13c88f7940778e5b36f8344158e8e54b8'}
   - {seq: 10, filename: KR3ef005_010.yaml, hash: 'sha256:467317771af7bcc8b389ee8a0727bb35610bf05897228026781dfad40a7a3669'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef005_000.markers.yaml, hash: 'sha256:d6aba5ef55add91ada1f16ec9de524b826d72a25d4c80a16cc8a6f083874687c'}
+  - {seq: 0, role: markers, filename: assets/KR3ef005_000.markers.yaml, hash: 'sha256:d87e29f5ddf567157138c34c4b6a45117bfe8c39523e09e13e383edf78623089'}
   - {seq: 1, role: markers, filename: assets/KR3ef005_001.markers.yaml, hash: 'sha256:c0f873f932fcc53a195ed6bbcf14c903e1949638abbbc755e82d596629678b96'}
   - {seq: 2, role: markers, filename: assets/KR3ef005_002.markers.yaml, hash: 'sha256:a6d523ac473536c7b3acb15caa7f48d9880416a8811ea97ccdd4422938c31259'}
   - {seq: 3, role: markers, filename: assets/KR3ef005_003.markers.yaml, hash: 'sha256:5c3377f6f2692cba594310cbcb669592f772da35e288c9c2546e187a9ae7b423'}
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ef005_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 445
   label: 序
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ef005_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 445
     - 826
   label: 序
@@ -66,8 +66,8 @@ table_of_contents:
     marker_id: KR3ef005_jc_000-d3.h1s1
     span:
     - body
-    - 0
-    - 608
+    - 826
+    - 1434
   label: 傷寒卒病論集
   type: section
   level: 1
@@ -391,7 +391,7 @@ table_of_contents:
   label: 辨發汗吐下後病脈證並治法第二十二
   type: section
   level: 2
-hash: sha256:4d1cc53bc9c6b80683de36d349a50ebb715f31244fff8a64c41b1b95c45aec8b
+hash: sha256:a6f187a6282ae1c9b0a12a04995241815d07e82d088aba3a2a206718bfcdd739
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ef005_000-jc.yaml, hash: 'sha256:91162d71a2490f37e6b83779c42c4d3269e177f42b7f388535e5cc91668935c3'}
+  - {seq: 0, filename: KR3ef005_000-jc.yaml, hash: 'sha256:9abac0c7429902961b7563dec72d525dda43674f2eb152b184dbc1b73c14c132'}
   - {seq: 1, filename: KR3ef005_001-jc.yaml, hash: 'sha256:863681c686c7eadc3cce749dd0940d35e0e6f6dc6a22bca0629e7636ffec0132'}
   - {seq: 2, filename: KR3ef005_002-jc.yaml, hash: 'sha256:d8e0db26075047bc1217e573631171a5e195d001e8acd424190ba2285473b086'}
   - {seq: 3, filename: KR3ef005_003-jc.yaml, hash: 'sha256:15d3cad365d912146b17b617488a96f6d5da73fc35e7495e62c8097a7ea65136'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 9, filename: KR3ef005_009-jc.yaml, hash: 'sha256:3ac370eefc9f52e00c729b2272c4aa009e41e25763ee60c88ccf4df687ef7528'}
   - {seq: 10, filename: KR3ef005_010-jc.yaml, hash: 'sha256:eda91b99c44a0b2d3747db802cc973e9ded98649f7ae411b293557b594d11ad7'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ef005_000-jc.markers.yaml, hash: 'sha256:8ec97e6b29ec8e65c83a4993be14109432ea69a4486cb51ce82166668878d104'}
+  - {seq: 0, role: markers, filename: assets/KR3ef005_000-jc.markers.yaml, hash: 'sha256:fab1acb932af70840236a2d8a17ea09897abe7ba13807d53b814cde225bc967b'}
   - {seq: 1, role: markers, filename: assets/KR3ef005_001-jc.markers.yaml, hash: 'sha256:ab1e39933edc65867f21a23bc69b932fd86544c62bbf24f2748def5b844d2c74'}
   - {seq: 2, role: markers, filename: assets/KR3ef005_002-jc.markers.yaml, hash: 'sha256:eea813120e877f2dd377b5e17228d81af8723d7201c093a7f88977549f484599'}
   - {seq: 3, role: markers, filename: assets/KR3ef005_003-jc.markers.yaml, hash: 'sha256:501e21279b777670728471c809ba6c270cc4e6eb5e2fdcf0fd4280d45e418b00'}
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ef005_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 445
   label: 序
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ef005_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 445
     - 826
   label: 序
@@ -66,8 +66,8 @@ table_of_contents:
     marker_id: KR3ef005_jc_000-d3.h1s1
     span:
     - body
-    - 0
-    - 608
+    - 826
+    - 1434
   label: 傷寒卒病論集
   type: section
   level: 1
@@ -391,4 +391,4 @@ table_of_contents:
   label: 辨發汗吐下後病脈證並治法第二十二
   type: section
   level: 2
-hash: sha256:f6ec84001411b76d12010f46b2be122b4c4f34afbf2c4e99854d6882d042af59
+hash: sha256:9e2a99c6290876c83a99ecf42894f7cd871d0a050f286dd3e64bde8be14c12e1
